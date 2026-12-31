@@ -10,11 +10,13 @@ The handwritten solutions are shown below.
 ## Handwritten solutions
 
 ### Problem 1 – Mixer
-![Mixer](./Problem1.jpg)
+![Mixer](../Problem1.jpg)
 
-![Splitter](./Problem2.jpg)
+### Problem 2 – Splitter
+![Splitter](../Problem2.jpg)
 
-![Separator](./Problem3.jpg)
+### Problem 3 – Separator
+![Separator](../Problem3.jpg)
 
 ## Results
 | Problem | Mass in (kg/h) | Mass out (kg/h) |
