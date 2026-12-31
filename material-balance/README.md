@@ -8,7 +8,9 @@ a splitter and a solid-liquid separator. The data are made up.
 The handwritten solutions are shown below.
 
 ![Mixer](Problem1.jpg)
+
 ![Splitter](Problem2.jpg)
+
 ![Separator](Problem3.jpg)
 
 ## Results
