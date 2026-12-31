@@ -7,11 +7,16 @@ a splitter and a solid-liquid separator. The data are made up.
 ## How to see it
 The handwritten solutions are shown below.
 
-![Mixer](Problem1.jpg)
+## Handwritten solutions
 
-![Splitter](Problem2.jpg)
+### Problem 1 – Mixer
+![Mixer](https://raw.githubusercontent.com/ZohaChartabMohammadi/units-and-conversions/main/material-balance/Problem1.jpg)
 
-![Separator](Problem3.jpg)
+### Problem 2 – Splitter
+![Splitter](https://raw.githubusercontent.com/ZohaChartabMohammadi/units-and-conversions/main/material-balance/Problem2.jpg)
+
+### Problem 3 – Separator
+![Separator](https://raw.githubusercontent.com/ZohaChartabMohammadi/units-and-conversions/main/material-balance/Problem3.jpg)
 
 ## Results
 | Problem | Mass in (kg/h) | Mass out (kg/h) |
